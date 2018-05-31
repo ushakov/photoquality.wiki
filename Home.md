@@ -1,0 +1,9 @@
+# Welcome to the photoquality wiki!
+
+This is a test wiki page to see what github wiki is.
+
+```python
+def __init__(self):
+    print('hello world')
+```
+
