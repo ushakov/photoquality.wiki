@@ -6,4 +6,4 @@ This is a test wiki page to see what github wiki is.
 def __init__(self):
     print('hello world')
 ```
-
+Take a look at [PageOne](PageOne)
